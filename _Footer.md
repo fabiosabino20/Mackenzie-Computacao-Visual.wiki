@@ -1,4 +1,4 @@
-# Grupo:
+# Grupo
 NOME: DIEGO GUEDES\
 TIA:32148127\
 RA:10389879
