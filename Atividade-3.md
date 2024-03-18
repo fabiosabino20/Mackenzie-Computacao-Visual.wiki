@@ -21,3 +21,5 @@ Publique o resultado dessa atividade no blog.
 
 Dica:
 O livro “Encyclopedia of Graphics File Formats” (Murray e vanRyper, 1996) é uma ótima referência e está disponível online sob licença Creative Commons.
+
+## Respostas
