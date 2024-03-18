@@ -36,7 +36,7 @@ Os arquivos JPEG se popularizaram com o surgimento das câmeras digitais e da Wo
 Fotógrafos experientes ainda não usam tanto o formato JPEG porque querem manter todos os detalhes da imagem para pós-processamento ou impressão. No entanto, esse tipo de arquivo continua sendo muito popular.
 
 ## Vantagens: 
--Os arquivos JPEG são considerados o formato de arquivo de imagem mais reconhecido no mundo todo e são compatíveis com a maioria dos navegadores, softwares e aplicativos.
+<p>-Os arquivos JPEG são considerados o formato de arquivo de imagem mais reconhecido no mundo todo e são compatíveis com a maioria dos navegadores, softwares e aplicativos.</p>
 -Os tamanhos menores de arquivos permitem transferência e acesso rápidos para visualização online. Com o descarte inteligente de todas as cores que o olho humano não reconhece, o que se chama de compactação com perdas, os JPEGs reduzem o tamanho do arquivo o máximo possível. Em comparação com formatos sem perdas, como GIFs, os arquivos JPEG são consideravelmente menores.
 -O pós-processamento é mais fácil porque o balanço de branco e a saturação nas imagens JPEG são definidos com o clique do obturador.
 
