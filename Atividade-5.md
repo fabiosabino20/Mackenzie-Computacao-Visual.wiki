@@ -1,0 +1,14 @@
+Faça uma pesquisa sobre APIs gráficas e elabore um texto descrevendo os resultados da pesquisa.
+
+O seu texto deve conter:
+
+Uma breve descrição da API gráfica que você selecionou para a pesquisa;
+Como a pipeline é documentada pelos desenvolvedores da API;
+Quais linguagens de shading (shaders) são suportadas pela API;
+Um exemplo de código que demonstra o uso da API (pode ser um "Hello, World!" gráfico – renderizar um triângulo na tela);
+Um exemplo de código de shader suportado pela API;
+A descrição de um exemplo de aplicação que usa a API.
+Lembre-se de incluir todas as referências consultadas (livros, links de artigos, vídeos, etc.) e identificar todas as pessoas do grupo.
+
+Publique o resultado dessa atividade no blog.
+
